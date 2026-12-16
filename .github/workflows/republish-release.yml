@@ -1,0 +1,39 @@
+name: Publish Release as Bot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  republish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Preserve assets and recreate v5.0 as github-actions[bot]
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p assets
+          gh release download v5.0 --repo drake-crimson-iron/drake --dir assets
+          gh release delete v5.0 --repo drake-crimson-iron/drake --yes --cleanup-tag || true
+          cat << 'EOF' > notes.md
+          ## Drake 5.0 — Crimson Iron (Windows & Android)
+
+          100% offline Call of Dragons tracker — zero accounts, zero API keys, zero telemetry.
+
+          ### Downloads
+          - **Windows 10/11 (PC):** `Drake-5.0-Setup.zip` — Extract and double-click `Install-Drake.cmd` (English installer, no admin rights or .NET required).
+          - **Android 8+ (Mobile):** `Drake-5.0-CrimsonIron.apk` — Native app with zero network/storage permissions and offline on-device ML Kit OCR.
+
+          ### Highlights
+          - **Multi-Legion Optimizer (3–5 Marches)** with zero repeated Heroes, Artifacts, or War Pets
+          - **ROI Investment Planner** (exact 690 Legendary / 440 Epic skill token tables)
+          - **Battle & T4/T5 Healing Cost Calculator** (Mana, Gold, Speedup hours)
+          - **Offline Screenshot OCR** (Windows `Ctrl+V` + Always-on-Top KvK Mini-HUD / Android Photo Picker)
+          - **PC ↔ Mobile JSON Backup Sync**
+          EOF
+          gh release create v5.0 assets/Drake-5.0-Setup.zip assets/Drake-5.0-CrimsonIron.apk assets/SHA256SUMS.txt \
+            --repo drake-crimson-iron/drake \
+            --title "Drake 5.0 — Crimson Iron" \
+            --notes-file notes.md
