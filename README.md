@@ -1,4 +1,4 @@
-# Drake 5.4.1 — Crimson Dominion
+# Drake 5.5 — Crimson Dominion
 
 [![Antivirus & Integrity Scan](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml/badge.svg)](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml)
 
@@ -9,18 +9,17 @@ Every release asset is automatically verified on GitHub's cloud runners by **Mic
 
 | File | Platform | SHA-256 Checksum |
 | --- | --- | --- |
-| Drake-5.4.1-Setup.zip | Windows 10/11 (Graphical Setup Wizard) | `96d0a8ccf3af544a67f3f148373d2836f9052a462068372790836d512a46a4fb` |
-| Drake-5.4.1-CrimsonDominion.apk | Android 8+ (Full 5.4.1 Parity, 0 permissions) | `e8431c994375bc2e21a32479d7e81a2369491d2df97d3a0afccdd077b277591c` |
+| Drake-5.5-Setup.zip | Windows 10/11 (Graphical Setup Wizard) | `1be91d635fc44a1d66918f14f8b0090bd71bff1cb0ecc0c3f45452cb9165d4f6` |
+| Drake-5.5-CrimsonDominion.apk | Android 8+ (Full 5.5 Parity, 0 permissions) | `88f985684fbce0c3f42c8d78f07c6d154fbcc7bebd0073de354453d4ae19340b` |
 
-### Highlights in v5.4.1 — Crimson Dominion (PC & Android)
-- **War Pet Combat Model & Skill Swap Optimizer:** Exact War Pet combat scaling curves (**ATK / DEF / HP + Δ%**, 10s **DF / HF / Rage**, **Utility /5**), per-skill removal score impact, ranked `0★–3★` Skill Swap recommendations inside the Legion Configurator, and persistent 8-slot Pet builds in `collection-v2.json`.
+### Highlights in v5.5 — Crimson Dominion (PC & Android)
+- **9-Principle Tactile UI/UX Engine:** *Pulse to Confirm*, *Expand the Same Element*, *Crossfade Icons with Blur*, *Rubber Band Past the Edge* overscroll physics, *Reveal with Masks*, *Stage the Focus* spotlight dimming, *Fitts's Law* ergonomic targets, *Hick's Law* progressive disclosure, and *Doherty Threshold (< 300ms)* responsiveness.
+- **War Pet Combat Model & Skill Swap Optimizer:** Exact War Pet combat scaling curves (**ATK / DEF / HP + Δ%**, 10s **DF / HF / Rage**, **Utility /5**), per-skill removal score impact, ranked `0★–3★` Skill Swap recommendations, and persistent 8-slot Pet builds in `collection-v2.json`.
 - **Upgraded T4/T5 Unit OCR & Auto-Sync:** Color-stripped grayscale OCR eliminates troop portrait interference for 100% accurate T4/T5 counts and auto-syncs into *My Collection → Units & Research*.
-- **Research Impact on Legions:** Simulates up to 10 sequential research steps ranked by **Gain per Day** or **Highest Gain**, with **Faction Buffs** (*Wilderburg*, *League of Order*, *Springwardens*), Research Speed (0–500%), Time Limits, Army/Unit focus, and exact Combat Index `%` gains per pinned legion.
-- **Build from My Heroes (Hero-Pairs Multi-Legion):** Beam-search multi-march builder for 3–5 conflict-free Hero Pairs directly from your owned Heroes & troop stock — no Artifacts or War Pets required, with Lock/Unlock, even troop splitting, and 1-click **Impact on Legions**.
-- **3-Tab Command Center Home, War Pet Builder (8 Slots · 0★–3★), Automatic Video & Photo Collection OCR, Interactive 102-Tech Research Academy Tree, Interactive 4-Branch Talent Trees, 5-Legion Optimizer, KvK Battles (+ Battle OCR & Healing), Power Trend Charts, ROI Planner, and 2-Way PC ↔ Android JSON Sync.**
+- **Research Impact on Legions, Build from My Heroes (3–5 Pairs), 3-Tab Command Center, Interactive 102-Tech Research Academy Tree + Video OCR, Interactive 4-Branch Talent Trees, 5-Legion Optimizer, KvK Battles (+ Battle OCR & Healing), ROI Planner, and 2-Way PC ↔ Android JSON Sync.**
 
 ---
 
-### Download (Latest Release v5.4.1)
-- **Windows 10/11 (PC Graphical Setup Wizard):** Download `Drake-5.4.1-Setup.zip` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click `Install-Drake.cmd` (no admin rights or .NET required).
-- **Android 8+ (Mobile App):** Download `Drake-5.4.1-CrimsonDominion.apk` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your phone (zero system/network permissions).
+### Download (Latest Release v5.5)
+- **Windows 10/11 (PC Graphical Setup Wizard):** Download `Drake-5.5-Setup.zip` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click `Install-Drake.cmd` (no admin rights or .NET required).
+- **Android 8+ (Mobile App):** Download `Drake-5.5-CrimsonDominion.apk` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your phone (zero system/network permissions).
