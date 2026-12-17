@@ -1,4 +1,4 @@
-# Drake 5.1 — Crimson Dominion
+# Drake 5.2 — Crimson Dominion
 
 [![Antivirus & Integrity Scan](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml/badge.svg)](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml)
 
@@ -9,18 +9,18 @@ Every release asset is automatically verified on GitHub's cloud runners by **Mic
 
 | File | Platform | SHA-256 Checksum |
 | --- | --- | --- |
-| Drake-5.1-Setup.zip | Windows 10/11 (Graphical Setup Wizard) | `1663c65891d27546025a7cc3f4e3b398bf7cca9968eb817f32c32de64e62944f` |
-| Drake-5.1-CrimsonDominion.apk | Android 8+ (Full 5.1 Parity, 0 permissions) | `f6262de452634c8c9e0cba4a54ba1417cbf86648c1882fc04767075513f2fcb2` |
+| Drake-5.2-Setup.zip | Windows 10/11 (Graphical Setup Wizard) | `70b52c12ff8f145254f93f35c0ed130b3b20605b664ce6cc7c0d0df9828b8f08` |
+| Drake-5.2-CrimsonDominion.apk | Android 8+ (Full 5.2 Parity, 0 permissions) | `dd485a1c35c427a30fb4bc9a66c06030cfd7a046cb8d8d64a0a43c25d088c33d` |
 
-### Highlights in v5.1 — Crimson Dominion (PC & Android)
-- **Interactive Research Academy Tree & Video/Photo OCR:** Full 102-tech Military & Economic research trees, T5 route planner, College level checks, base resource & time totals, and offline video/screenshot OCR import + JSON export.
-- **Crimson Dominion Command UI:** Dark gothic Command Center, live Legion rating ring, full Hero/Artifact/War Pet Hall with 5-skill level tables and clickable pairings.
-- **My Collection & Interactive Talent Trees:** Own/Plan builds for all 73 Heroes, 49 Artifacts, and 14 War Pets, interactive 4-branch talent trees with Undo/Redo, and 1-tap auto-fill for all recommended builds.
-- **Legion Configurator & 5-Legion Optimizer:** Season S1–Strife Symphony filtering, slot alternatives swap, real Collection/Plan stat evaluation, and 3–5 conflict-free marches with T4/T5 reserve calculation.
-- **Account Overview, Reserve Analysis, Bonuses (+ Buffs OCR), KvK Battles (+ Battle OCR & Healing), Squad Comparison, Power Trend Charts, ROI Planner (690 Leg / 440 Epic), and 2-Way PC ↔ Android JSON Sync.**
+### Highlights in v5.2 — Crimson Dominion (PC & Android)
+- **War Pet Builder & Optimizer (8 Slots · 0★–3★):** 6 attribute sliders with active scaling highlight, Upgrade Mode (+Δ marginal gains), Crit/Buffs/Damage Factor/DPS/Cost per DPS breakdown, Quality Grade (C–S+), 1-click Auto-Build Top 8, and shareable Build String Import/Export.
+- **Automatic Video & Photo Collection OCR:** Import owned Heroes, Artifacts, and War Pets directly from English screen recordings (MP4/MOV/MKV/WEBM) or screenshots with an interactive review checklist.
+- **Interactive 102-Tech Research Academy Tree & Video/Photo OCR:** Visual Military & Economic trees, T5 route planner, College level checks, resource & time totals, and JSON export.
+- **My Collection & Interactive Talent Trees:** Own/Plan builds for all 73 Heroes, 49 Artifacts, and 29 War Pets with interactive 4-branch talent trees and 1-click recommended build auto-fill.
+- **Legion Configurator, 5-Legion Optimizer, Account Overview, Reserve Analysis, Bonuses (+ Buffs OCR), KvK Battles (+ Battle OCR & Healing), Squad Comparison, Power Trend Charts, ROI Planner, and 2-Way PC ↔ Android JSON Sync.**
 
 ---
 
-### Download (Latest Release v5.1)
-- **Windows 10/11 (PC Graphical Setup Wizard):** Download `Drake-5.1-Setup.zip` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click `Install-Drake.cmd` (no admin rights or .NET required).
-- **Android 8+ (Mobile App):** Download `Drake-5.1-CrimsonDominion.apk` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your phone (zero system/network permissions).
+### Download (Latest Release v5.2)
+- **Windows 10/11 (PC Graphical Setup Wizard):** Download `Drake-5.2-Setup.zip` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click `Install-Drake.cmd` (no admin rights or .NET required).
+- **Android 8+ (Mobile App):** Download `Drake-5.2-CrimsonDominion.apk` from [Releases](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your phone (zero system/network permissions).
