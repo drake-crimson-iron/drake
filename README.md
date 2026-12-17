@@ -9,7 +9,7 @@ Every release asset is automatically verified on GitHub's cloud runners by **Mic
 
 | File | Platform | SHA-256 Checksum |
 | --- | --- | --- |
-| Drake-5.1-Setup.zip | Windows 10/11 (Graphical Setup Wizard) | `071ecf96ad6d0ce8d397ed9d9bfa21474b0a729080e50ec756d43d8d0f81cd9e` |
+| Drake-5.1-Setup.zip | Windows 10/11 (Graphical Setup Wizard) | `b678f71b7b4b4b9ea47ed132194d1c416d40bee3cf8f71e21fa1e633d99cf526` |
 | Drake-5.0-CrimsonIron.apk | Android 8+ (0 permissions) | `f1172b771d491f4cdf0cac9a76e1db463cc107316d7e56287ea35ef37b2130d3` |
 
 ### What's New in v5.1 — Crimson Dominion
