@@ -28,5 +28,5 @@ jobs:
           - **Android 8+ (Mobile App):** `Drake-5.7.1-CrimsonDominion.apk` — Signed offline native app with zero system/network permissions.
           - **Checksums:** `SHA256SUMS.txt` (independently verified by Windows Defender & ClamAV on GitHub Actions).
           EOF
-          gh release delete v5.7.1 --yes --cleanup-tag || true
-          gh release create v5.7.1 --title "Drake 5.7.1 — Crimson Dominion (OCR Overhaul)" --notes-file notes.md
+          gh release delete v5.7.1 --repo "${{ github.repository }}" --yes --cleanup-tag || true
+          gh release create v5.7.1 --repo "${{ github.repository }}" --target main --title "Drake 5.7.1 — Crimson Dominion (OCR Overhaul)" --notes-file notes.md
