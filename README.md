@@ -1,10 +1,10 @@
-# Drake 5.8.1 — Crimson Dominion
+# Drake 5.8.2 — Crimson Dominion
 
 [![Antivirus & Integrity Scan](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml/badge.svg)](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml)
 
 **100% Offline Call of Dragons Companion, Legion Optimizer & Account Tracker** for **Windows 10/11** and **Android 8+** — full PC & Mobile parity, 6 languages (English default), zero API keys, zero accounts, zero telemetry.
 
-![Drake 5.8.1 — Command Center](screenshots/home-command-center.png)
+![Drake 5.8 — Command Center](screenshots/home-command-center.png)
 
 ---
 
@@ -21,7 +21,7 @@ Persistent Crimson Glass studio bar (`Skills [1]` · `Talents [2]` · `Builds [3
 ![Interactive 4-Branch Hero Talent Tree Studio](screenshots/hero-talent-studio.png)
 
 ### Suggested Builds & Exact Dynamic-Programming Talent Optimizer
-Compare curated CoD Wiki / GuildMeta builds against an **Exact DP Talent Optimizer** tailored to your real legion, role, troop tier, and level cap — then load into your plan with one click.
+Compare curated CoD Wiki / GuildMeta builds against an **Exact DP Talent Optimizer** tailored to your real legion, role, troop tier, and level cap — covering **all 73 heroes** on both PC and Android with one-click plan loading.
 
 ![Suggested Builds & Exact DP Talent Optimizer](screenshots/builds-optimizer.png)
 
@@ -42,20 +42,19 @@ Roll-quality evaluation (`S+` to `D`), 8-slot skill simulator (`0★–3★`), o
 
 ---
 
-## What's New in v5.8.1
-- **Universal Right-Click Action Palettes (PC):** Floating Crimson Glass menus on Heroes, Artifacts, War Pets, and Research Techs everywhere in the app.
-- **10× Faster Hero Studio Switching:** Locked segmented header across `Skills [1]`, `Talents [2]`, and `Builds [3]` with live skill/talent/preset badges and unified `Current build / My plan` mode toggle.
-- **App-Wide Dark Crimson Dominion ToolTips:** Replaced stock Windows tooltips with obsidian-crimson-gold floating glass pills with smooth fade-in.
-- **60 FPS & Sub-400 ms Responsiveness:** Median first render **44 ms**, async background DP Talent Solver & ROI Planner, GPU-cached portraits, and zero-leak transitions.
+## What's New in v5.8.2 (Android Builds & Optimizer Overhaul) & PC v5.8.1
+- **Android 5.8.2 — Builds & Exact DP Optimizer for All 73 Heroes:** Full interactive Exact DP Talent Optimizer directly on `Collection → Builds`, automatic optimal Role Builds for all 32 heroes without static Wiki presets (e.g., Bakshi, Agnar, Alistair, Gwanwyn, Ffraegar), Lv. `2..60` level scaling on all curated builds, fixed Full Catalog optimizer hang in Legions, exact 1:1 CoD talent validation rules, auto-centered Talent Tree canvas, and full 4/4 automated JUnit audit verification.
+- **PC 5.8.1 — Universal Right-Click Action Palettes & Hero Studio Bar:** Floating Crimson Glass action menus on Heroes, Artifacts, War Pets, and Research Techs; locked segmented `Skills [1] · Talents [2] · Builds [3]` header; and app-wide obsidian-crimson-gold dark ToolTips.
+- **60 FPS & Sub-400 ms Responsiveness:** Async background solvers, GPU-cached portraits, and zero-leak transitions on both PC and Android.
 - **Precision 100% Offline OCR (PC & Android):** Heroes Collection (`24/24` exact), Research Academy Tree (`92/102`, `0` mismatches), Buffs (`33/33`), Profile, Units, and KvK Battle Reports — zero internet required.
 - **Full PC ↔ Android Sync:** Export and import your complete profile, heroes, talents, research, war pets, and battles via a single local JSON backup.
 
 ---
 
-## Download (Latest Release v5.8.1)
+## Download (Latest Release v5.8.2)
 
-- **Windows 10/11 (Graphical Setup Wizard):** Download **`Drake-5.8.1-Setup.zip`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click **`Install-Drake.cmd`** (no admin rights or .NET install required; portable `App\Drake.exe` mode also included).
-- **Android 8+ (Mobile Companion):** Download **`Drake-5.8.1-CrimsonDominion.apk`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your device (**zero system or network permissions**).
+- **Android 8+ (v5.8.2 Mobile Companion):** Download **`Drake-5.8.2-CrimsonDominion.apk`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your device (**zero system or network permissions**, clean update over `5.8.1`).
+- **Windows 10/11 (v5.8.1 Graphical Setup Wizard):** Download **`Drake-5.8.1-Setup.zip`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click **`Install-Drake.cmd`** (no admin rights or .NET install required; portable `App\Drake.exe` mode also included).
 
 ---
 
@@ -65,5 +64,5 @@ Every release binary is automatically scanned on clean GitHub Actions runners by
 
 | File | Platform | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
+| `Drake-5.8.2-CrimsonDominion.apk` | Android 8+ (Full 5.8.2 Parity, 0 permissions) | 70.1 MB | `2ab0e2803ccb3e1a8abf2972daadbbdbfce571285593f63b91bf8e7b6b5e64d3` |
 | `Drake-5.8.1-Setup.zip` | Windows 10/11 (Graphical Setup Wizard) | 177.3 MB | `4999fc9d3fa22fc62b1a6223b6970ac21f8216ced8c07e998555b29c3243f567` |
-| `Drake-5.8.1-CrimsonDominion.apk` | Android 8+ (Full 5.8.1 Parity, 0 permissions) | 70.1 MB | `762434b196e912ea88e9075bf9dca8d1ce59c3d4e6ef8eb5e23f4be4341a0302` |

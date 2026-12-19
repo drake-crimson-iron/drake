@@ -12,13 +12,13 @@ jobs:
     name: Windows Defender Scan (PC & Android)
     runs-on: windows-latest
     steps:
-      - name: Download Release v5.8.1 Assets
+      - name: Download Release v5.8.2 Assets
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Path scan -Force | Out-Null
-          Invoke-WebRequest -Uri "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.1/Drake-5.8.1-Setup.zip" -OutFile "scan/Drake-5.8.1-Setup.zip"
-          Invoke-WebRequest -Uri "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.1/Drake-5.8.1-CrimsonDominion.apk" -OutFile "scan/Drake-5.8.1-CrimsonDominion.apk"
-          Invoke-WebRequest -Uri "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.1/SHA256SUMS.txt" -OutFile "scan/SHA256SUMS.txt"
+          Invoke-WebRequest -Uri "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.2/Drake-5.8.1-Setup.zip" -OutFile "scan/Drake-5.8.1-Setup.zip"
+          Invoke-WebRequest -Uri "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.2/Drake-5.8.2-CrimsonDominion.apk" -OutFile "scan/Drake-5.8.2-CrimsonDominion.apk"
+          Invoke-WebRequest -Uri "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.2/SHA256SUMS.txt" -OutFile "scan/SHA256SUMS.txt"
 
       - name: Verify SHA-256 Checksums
         shell: pwsh
@@ -40,18 +40,18 @@ jobs:
           & $mp -SignatureUpdate
           & $mp -Scan -ScanType 3 -File "$PWD\scan\Drake-5.8.1-Setup.zip"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          & $mp -Scan -ScanType 3 -File "$PWD\scan\Drake-5.8.1-CrimsonDominion.apk"
+          & $mp -Scan -ScanType 3 -File "$PWD\scan\Drake-5.8.2-CrimsonDominion.apk"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
   clamav-linux:
     name: ClamAV Antivirus Scan (Linux)
     runs-on: ubuntu-latest
     steps:
-      - name: Download Release v5.8.1 Assets
+      - name: Download Release v5.8.2 Assets
         run: |
           mkdir -p scan
-          curl -fsSL -o scan/Drake-5.8.1-Setup.zip "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.1/Drake-5.8.1-Setup.zip"
-          curl -fsSL -o scan/Drake-5.8.1-CrimsonDominion.apk "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.1/Drake-5.8.1-CrimsonDominion.apk"
+          curl -fsSL -o scan/Drake-5.8.1-Setup.zip "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.2/Drake-5.8.1-Setup.zip"
+          curl -fsSL -o scan/Drake-5.8.2-CrimsonDominion.apk "https://github.com/drake-crimson-iron/drake/releases/download/v5.8.2/Drake-5.8.2-CrimsonDominion.apk"
 
       - name: Install ClamAV & Scan Assets
         run: |
@@ -59,4 +59,4 @@ jobs:
           sudo apt-get install -y -qq clamav
           sudo systemctl stop clamav-freshclam || true
           sudo freshclam || true
-          clamscan --infected --stdout scan/Drake-5.8.1-Setup.zip scan/Drake-5.8.1-CrimsonDominion.apk
+          clamscan --infected --stdout scan/Drake-5.8.1-Setup.zip scan/Drake-5.8.2-CrimsonDominion.apk
