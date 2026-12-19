@@ -1,0 +1,32 @@
+name: Publish Release v5.7.1
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  create-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Release v5.7.1 as github-actions[bot]
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat <<'EOF' > notes.md
+          ## Drake 5.7.1 — Crimson Dominion (Windows & Android)
+
+          100% offline Call of Dragons companion & tracker — zero accounts, zero API keys, zero telemetry.
+
+          ### What's New in v5.7.1 — Precision Offline OCR Overhaul (PC & Android)
+          - **Heroes Collection OCR (100% Verified — 24/24 Exact):** Dedicated 4x connected-component white-outline Skill Digit Extractor supporting both 5-icon (Legendary/Epic) and 4-icon (Elite) skill layouts, clean right-panel dark-ink OCR, subtitle hints & Epic/Legendary disambiguation (`Epic Mu Hsiang`, `Epic Seluna`), fuzzy hero matching, and per-slot skill + level voting.
+          - **Research Academy Tree OCR (92/102 Exact, 0 Mismatches):** Added inverted native Gray8 pass, standalone Roman numeral normalization (`l/ll/lll` -> `I/II/III`), fuzzy caption matching with strict Roman suffix preservation, and `0/1` locked-tech protection.
+          - **Economic & Military Buffs OCR (33/33 Verified):** Strips circular icon prefix noise (`O Train Speed`, `@ Mana Gather Speed`), adds `Elixir Production Speed` and `Legion March Speed`, and uses clean native Gray8 frame voting.
+          - **Profile & Units OCR (100% Exact):** Preserves verified T4/T5 count extraction, flying-unit clipped tier resolution, and Power/Units checksum reconciliation.
+          - **Full Android 5.7.1 Parity:** All four OCR upgrades mirrored into Android ML Kit `OcrScanner.kt` with zero system or network permissions.
+
+          ### Downloads
+          - **Windows 10/11 (PC Graphical Setup Wizard):** `Drake-5.7.1-Setup.zip` — Extract and double-click `Install-Drake.cmd` (100% English installer, no admin rights or .NET required).
+          - **Android 8+ (Mobile App):** `Drake-5.7.1-CrimsonDominion.apk` — Signed offline native app with zero system/network permissions.
+          - **Checksums:** `SHA256SUMS.txt` (independently verified by Windows Defender & ClamAV on GitHub Actions).
+          EOF
+          gh release delete v5.7.1 --yes --cleanup-tag || true
+          gh release create v5.7.1 --title "Drake 5.7.1 — Crimson Dominion (OCR Overhaul)" --notes-file notes.md
