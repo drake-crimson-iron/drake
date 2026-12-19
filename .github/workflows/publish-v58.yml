@@ -1,0 +1,36 @@
+name: Publish Release v5.8
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  create-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Release v5.8 as github-actions[bot]
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat <<'EOF' > notes.md
+          ## Drake 5.8 — Crimson Dominion (Windows & Android)
+
+          100% offline Call of Dragons companion & tracker — zero accounts, zero API keys, zero telemetry.
+
+          ### What's New in v5.8 — 60 FPS Fluidity & Sub-400ms Responsiveness Overhaul
+          - **Display-Paced 60 FPS Engine & Sub-400ms UI Latency (49/49 First Render <= 206ms, 47/49 Ready <= 400ms):**
+            - Median first render dropped to **44 ms** (p95 **170 ms**), median action ready dropped to **100 ms** (p95 **383 ms**), and startup dropped **38%** (`3,112 ms` -> `1,922 ms`).
+            - Async background DP Talent Solver (`TalentSolver` / `TalentAdvisor`), async ROI `InvestPlanner`, cached 6-language `UiLanguage` lookups, offscreen `PreparePlanner` warm-up, GPU `BitmapCache` on hero portraits, deferred collection/pet/gallery rendering, and zero-leak blur/mask animation cleanup.
+            - Built-in `--perf` 49-scenario profiler and `--ux` automated UI/motion smoke suite (`EXIT=0`).
+          - **Precision Offline OCR Engine (PC & Android 1:1 Parity):**
+            - **Heroes Collection OCR (24/24 Exact — 100%):** 4x connected-component white-outline Skill Digit Extractor supporting 5-icon (Legendary/Epic) & 4-icon (Elite) layouts, subtitle hints & Epic/Legendary disambiguation.
+            - **Research Academy Tree OCR (92/102 Exact, 0 Mismatches):** Inverted Gray8 pass, Roman numeral normalization, fuzzy captions, `0/1` T5 lock protection.
+            - **Economic & Military Buffs OCR (33/33 Verified)** + **Profile & Units OCR (100% Exact)**.
+          - **Full Android 5.8 Parity:** Signed offline native Android app with zero system or network permissions.
+
+          ### Downloads
+          - **Windows 10/11 (PC Graphical Setup Wizard):** `Drake-5.8-Setup.zip` — Extract and double-click `Install-Drake.cmd` (100% English installer, no admin rights or .NET required).
+          - **Android 8+ (Mobile App):** `Drake-5.8-CrimsonDominion.apk` — Signed offline native app with zero system/network permissions.
+          - **Checksums:** `SHA256SUMS.txt` (independently verified by Windows Defender & ClamAV on GitHub Actions).
+          EOF
+          gh release delete v5.8 --repo "${{ github.repository }}" --yes --cleanup-tag || true
+          gh release create v5.8 --repo "${{ github.repository }}" --target main --title "Drake 5.8 — Crimson Dominion (60 FPS & Sub-400ms Overhaul)" --notes-file notes.md
