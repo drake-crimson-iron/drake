@@ -1,10 +1,10 @@
-# Drake 5.8.2 — Crimson Dominion
+# Drake 6 Gamma — Crimson Dominion
 
 [![Antivirus & Integrity Scan](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml/badge.svg)](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml)
 
-**100% Offline Call of Dragons Companion, Legion Optimizer & Account Tracker** for **Windows 10/11** and **Android 8+** — full PC & Mobile parity, 6 languages (English default), zero API keys, zero accounts, zero telemetry.
+**100% Offline Call of Dragons Companion, Research Forecaster & Legion Optimizer** for **Windows 10/11** and **Android 8+** — full PC & Mobile parity, 6 languages (English default), zero API keys, zero accounts, zero telemetry.
 
-![Drake 5.8 — Command Center](screenshots/home-command-center.png)
+![Drake 6 Gamma — Command Center](screenshots/home-command-center.png)
 
 ---
 
@@ -30,8 +30,8 @@ Automatically builds 3 to 5 optimal marches with **zero repeated heroes, artifac
 
 ![5-Legion Conflict-Free Formation Optimizer](screenshots/five-legions.png)
 
-### 102-Tech Research Academy & Legion Impact Analyzer
-Track both Military and Economy research trees (manually or via **Offline Video/Screenshot OCR**), highlight your optimal next research path, and measure exact ATK/DEF/HP impact across your marches.
+### 102-Tech Research Academy & Multi-Step Research Forecaster
+Track both Military and Economy research trees (manually or via **Offline Video/Screenshot OCR**), auto-read your Research Speed, expand full prerequisite paths, and run a **Deadline Beam-Search Optimizer** (`1d`–`30d`) to maximize total army combat gain.
 
 ![102-Tech Research Academy Tree](screenshots/research-academy.png)
 
@@ -42,19 +42,19 @@ Roll-quality evaluation (`S+` to `D`), 8-slot skill simulator (`0★–3★`), o
 
 ---
 
-## What's New in v5.8.2 (Android Builds & Optimizer Overhaul) & PC v5.8.1
-- **Android 5.8.2 — Builds & Exact DP Optimizer for All 73 Heroes:** Full interactive Exact DP Talent Optimizer directly on `Collection → Builds`, automatic optimal Role Builds for all 32 heroes without static Wiki presets (e.g., Bakshi, Agnar, Alistair, Gwanwyn, Ffraegar), Lv. `2..60` level scaling on all curated builds, fixed Full Catalog optimizer hang in Legions, exact 1:1 CoD talent validation rules, auto-centered Talent Tree canvas, and full 4/4 automated JUnit audit verification.
-- **PC 5.8.1 — Universal Right-Click Action Palettes & Hero Studio Bar:** Floating Crimson Glass action menus on Heroes, Artifacts, War Pets, and Research Techs; locked segmented `Skills [1] · Talents [2] · Builds [3]` header; and app-wide obsidian-crimson-gold dark ToolTips.
-- **60 FPS & Sub-400 ms Responsiveness:** Async background solvers, GPU-cached portraits, and zero-leak transitions on both PC and Android.
+## What's New in Drake 6 Gamma (PC & Android)
+- **Multi-Step Research Forecast Engine (`Forecast`):** Automatically pulls your real **Research Speed (%)** from Account Bonuses or your Research Tree, expands whole prerequisite chains (including Scholarship), and uses a **Deadline Beam-Search Optimizer** (`1d / 3d / 7d / 14d / 30d`) to find the highest-gain research sequence inside your time budget — plus a direct Goal progress line on the Command Center Home screen.
+- **Gamma Visual & 75 FPS ReadyToRun Architecture (PC):** Unified 350° Crimson-Iron palette harmonization, GPU-composited **Number Odometer** rolling counters, non-blocking **Text Decode** reveal, packed single-atlas Academy icons, and **ReadyToRun** Windows x64 compilation (~980 ms cold render, 70–78 FPS).
+- **Exact DP Talent Optimizer & Builds for All 73 Heroes (PC & Android):** Curated CoD Wiki / GuildMeta presets with Lv. `2..60` scaling plus Exact DP optimal Role Builds for every hero, 1:1 CoD talent tree validation, and zero-permission Android companion (`5/5` automated JUnit audit suites passing).
 - **Precision 100% Offline OCR (PC & Android):** Heroes Collection (`24/24` exact), Research Academy Tree (`92/102`, `0` mismatches), Buffs (`33/33`), Profile, Units, and KvK Battle Reports — zero internet required.
 - **Full PC ↔ Android Sync:** Export and import your complete profile, heroes, talents, research, war pets, and battles via a single local JSON backup.
 
 ---
 
-## Download (Latest Release v5.8.2)
+## Download (Latest Release v6.0 — Drake 6 Gamma)
 
-- **Android 8+ (v5.8.2 Mobile Companion):** Download **`Drake-5.8.2-CrimsonDominion.apk`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your device (**zero system or network permissions**, clean update over `5.8.1`).
-- **Windows 10/11 (v5.8.1 Graphical Setup Wizard):** Download **`Drake-5.8.1-Setup.zip`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click **`Install-Drake.cmd`** (no admin rights or .NET install required; portable `App\Drake.exe` mode also included).
+- **Windows 10/11 (ReadyToRun + Graphical Setup Wizard):** Download **`Drake-6-Gamma-Setup.zip`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click **`Install-Drake.cmd`** (no admin rights or .NET install required; portable `App\Drake.exe` mode also included).
+- **Android 8+ (Mobile Companion v6.0):** Download **`Drake-6-Gamma.apk`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your device (**zero system or network permissions**, clean update over `5.8.x`).
 
 ---
 
@@ -64,5 +64,5 @@ Every release binary is automatically scanned on clean GitHub Actions runners by
 
 | File | Platform | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| `Drake-5.8.2-CrimsonDominion.apk` | Android 8+ (Full 5.8.2 Parity, 0 permissions) | 70.1 MB | `2ab0e2803ccb3e1a8abf2972daadbbdbfce571285593f63b91bf8e7b6b5e64d3` |
-| `Drake-5.8.1-Setup.zip` | Windows 10/11 (Graphical Setup Wizard) | 177.3 MB | `4999fc9d3fa22fc62b1a6223b6970ac21f8216ced8c07e998555b29c3243f567` |
+| `Drake-6-Gamma-Setup.zip` | Windows 10/11 (ReadyToRun + Setup Wizard) | 174.1 MB | `826c8eb34e8a4ddef120505175a480bfac6db6e1d6ab6526a3567e7a2c517cd5` |
+| `Drake-6-Gamma.apk` | Android 8+ (Full 6 Gamma Parity, 0 permissions) | 70.1 MB | `351c4de6bae4182b609ec5c139e8f36a83ce6b6eca5f166823bb5575ae962913` |
