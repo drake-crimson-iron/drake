@@ -1,0 +1,43 @@
+name: Publish Release v6.0
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Release v6.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat <<'EOF' > notes.md
+          # Drake 6 Gamma - Crimson Dominion (PC & Android)
+
+          **100% Offline Call of Dragons Companion, Research Forecaster & Legion Optimizer** - zero API keys, zero telemetry, zero external accounts, 6 languages (English default).
+
+          ## What's New in Drake 6 Gamma (PC & Android)
+          - **Multi-Step Research Forecast Engine (`Forecast`):**
+            - Automatically reads your real **Research Speed (%)** from Account Bonuses or your Research Tree (with manual override and 1-click reset).
+            - Expands full prerequisite chains (including Research Speed techs like Scholarship) instead of only 1-step lookahead, and never ends with an unproductive unlock.
+            - **Deadline Beam-Search Optimizer (1d / 3d / 7d / 14d / 30d):** Maximizes total army combat index gain within your time budget across promising efficiency and strength frontiers, then orders steps cleanly.
+            - **Goal Shortcut on Command Center Home:** Direct step & College requirement indicator toward your target research (e.g., T5 units).
+          - **Gamma Motion & 75 FPS ReadyToRun Architecture (PC):**
+            - Unified 350-degree Crimson-Iron palette harmonization, GPU-composited **Number Odometer** rolling counters, non-blocking **Text Decode** reveal, and instant navigation triggers.
+            - Packed single-atlas Academy study icons and **ReadyToRun** Windows x64 compilation (~980 ms cold render, 70-78 FPS).
+          - **Full PC & Android 6 Gamma Feature Parity:**
+            - Exact DP Talent Optimizer & Optimal Role Builds for all 73 heroes (owned or preview), 1:1 CoD talent validation, 5-Legion Conflict-Free Optimizer, War Pet Combat Builder (8 slots, S+ quality grader, skill swaps), 102-Tech Research Academy, offline Video/Photo OCR (Heroes, Research Tree, Buffs, Profile, Units, Battle Reports), and 2-way JSON sync.
+
+          ## Downloads
+          - **Windows 10/11 (PC ReadyToRun + Graphical Setup Wizard):** `Drake-6-Gamma-Setup.zip` (extract & double-click `Install-Drake.cmd`, or run `App\Drake.exe` portably - no admin rights or .NET required).
+          - **Android 8+ (Mobile Companion v6.0):** `Drake-6-Gamma.apk` (zero system/network permissions, signed v2/v3, clean in-place upgrade over v5.8.x).
+          - **Integrity:** Verify against `SHA256SUMS.txt` or inspect automated Windows Defender + ClamAV scan logs in Actions.
+          EOF
+          gh release create v6.0 \
+            --repo "${{ github.repository }}" \
+            --target main \
+            --title "Drake 6 Gamma - Crimson Dominion (PC & Android)" \
+            --notes-file notes.md
