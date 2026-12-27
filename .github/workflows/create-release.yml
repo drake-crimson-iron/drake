@@ -1,0 +1,36 @@
+name: Publish Release v6.1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Release v6.1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create v6.1 \
+            --repo "${{ github.repository }}" \
+            --title "Drake 6.1 Gamma — Crimson Foil, T5 Route & Live Q1/Q2 Tree (PC & Android)" \
+            --notes "$(cat <<'EOF'
+          ## Drake 6.1 Gamma — Crimson Dominion (Windows & Android)
+
+          100% offline Call of Dragons companion, T5 Route Planner, Research Forecaster & Legion Optimizer — zero accounts, zero API keys, zero telemetry.
+
+          ### Downloads
+          - **Windows 10/11 (PC ReadyToRun + Graphical Setup Wizard):** Download `Drake-6.1-Gamma-Setup.zip`, extract it, and double-click `Install-Drake.cmd` (English setup wizard, no admin rights or .NET install required; portable `App\Drake.exe` included).
+          - **Android 8+ (Mobile Companion v6.1):** Download `Drake-6.1-Gamma.apk` and install directly (**zero system/network permissions**, clean direct upgrade over `v6.0.x`).
+
+          ### What's New in v6.1 Gamma
+          - **T5 Route Planner (`CAV -> INF`) on PC & Android:** Full 18-building CoD Wiki cost & prerequisite DAG, dual research queues (`Q1 / Q2`), 1-2 builders, speedup allocation (`Research / Build / Universal`), and `Treaties / Sentinel Arrows / Master Blueprints` shortfall tracking.
+          - **Live Dual-Queue `Q1 / Q2` Research Tree & Blazing Fire Aura (PC & Android):** Interactive glowing `Q1` / `Q2` paths, animated fire vortex on active research heads, one-click step completion, drag-to-pan (`TreePan`), and instant zero-rebuild branch switching (`BranchView`).
+          - **Crimson Foil HLSL Pixel Shader & Woven Linen Surface (PC):** Hardware-accelerated spectral metallic foil glint (`CrimsonFoil.ps`), seamless crimson linen surface, and cursor-tracked 3D typographic depth parallax.
+          - **All 135 Official Offline War Pet Skill Icons (PC & Android):** Complete offline in-game War Pet skill icons across all 8 skill slots, picker dropdowns, and combat breakdowns.
+          - **Verified Clean:** Every binary is scanned by Microsoft Windows Defender & ClamAV with SHA-256 verification.
+          EOF
+          )"
