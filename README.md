@@ -69,5 +69,5 @@ Every release binary is automatically scanned on clean GitHub Actions runners by
 
 | File | Platform | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| `Drake-6.1-Gamma-Setup.zip` | Windows 10/11 (ReadyToRun + Setup Wizard) | 175.5 MB | `5bbb8b3ea574c5a04ed591669c5a047cb7e121d86d83c5f03888b7093dc9b1d8` |
+| `Drake-6.1-Gamma-Setup.zip` | Windows 10/11 (ReadyToRun + Setup Wizard) | 175.5 MB | `42cb01e3d115cfa717c7b8cf72c1b4ef1aac9720407e4482c04a295e2b6e8e5f` |
 | `Drake-6.1-Gamma.apk` | Android 8+ (Full 6.1 Gamma Parity, 0 permissions) | 73.3 MB | `adf02a84fa58efc18646397679d24f9a157a5ff3e7b8c66fc40c55dbc11563c6` |
