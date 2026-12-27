@@ -1,17 +1,27 @@
-# Drake 6 Gamma — Crimson Dominion
+# Drake 6.1 Gamma — Crimson Dominion
 
 [![Antivirus & Integrity Scan](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml/badge.svg)](https://github.com/drake-crimson-iron/drake/actions/workflows/antivirus-scan.yml)
 
-**100% Offline Call of Dragons Companion, Research Forecaster & Legion Optimizer** for **Windows 10/11** and **Android 8+** — full PC & Mobile parity, 6 languages (English default), zero API keys, zero accounts, zero telemetry.
+**100% Offline Call of Dragons Companion, T5 Route Planner, Research Forecaster & Legion Optimizer** for **Windows 10/11** and **Android 8+** — full PC & Mobile parity, 6 languages (English default), zero API keys, zero accounts, zero telemetry.
 
-![Drake 6 Gamma — Command Center](screenshots/home-command-center.png)
+![Drake 6.1 Gamma — Command Center](screenshots/home-command-center.png)
 
 ---
 
 ## Visual Feature Showcase
 
+### T5 Route Planner (`CAV → INF`) & 18-Building DAG Scheduler
+Plan your exact path to T5 Cavalry and Infantry across **dual research queues (`Q1 / Q2`)**, **1–2 builders**, all **18 Call of Dragons building dependency tables**, speedup pools (`Research / Build / Universal`), and **Treaties / Sentinel Arrows / Master Blueprints** shortfall tracking — then jump into the live animated T5 tree in one click.
+
+![T5 Route Planner — Dual Research Queues & Building DAG](screenshots/t5-route-planner.png)
+
+### Live Dual-Queue `Q1 / Q2` Research Academy Tree (102 Techs)
+Drag-to-pan across both Military and Economy trees (`TreePan`) with zero-rebuild branch switching (`BranchView`), glowing `Q1` / `Q2` paths, animated **Fire5** vortices around active research heads, one-click step completion, and **100% Offline Video/Screenshot OCR**.
+
+![Live Dual-Queue T5 Research Academy Tree](screenshots/research-academy.png)
+
 ### Legion Builder & Universal Right-Click Action Palette
-Instant synergy scoring (`0–100`), troop/artifact/pet pairings, and right-click floating **Crimson Glass Action Palettes** on every Hero, Artifact, War Pet, and Research Tech across the app — jump straight to Commander/Deputy swaps, Talent Tree, Builds, Collection, or War Pet Builder in one click.
+Instant synergy scoring (`0–100`), troop/artifact/pet pairings, **Crimson Foil HLSL shader** highlights, and right-click floating **Crimson Glass Action Palettes** on every Hero, Artifact, War Pet, and Research Tech across the app.
 
 ![Legion Builder & Floating Hero Action Palette](screenshots/legion-builder-palette.png)
 
@@ -30,32 +40,26 @@ Automatically builds 3 to 5 optimal marches with **zero repeated heroes, artifac
 
 ![5-Legion Conflict-Free Formation Optimizer](screenshots/five-legions.png)
 
-### 102-Tech Research Academy & Multi-Step Research Forecaster
-Track both Military and Economy research trees (manually or via **Offline Video/Screenshot OCR**), auto-read your Research Speed, expand full prerequisite paths, and run a **Deadline Beam-Search Optimizer** (`1d`–`30d`) to maximize total army combat gain.
-
-![102-Tech Research Academy Tree](screenshots/research-academy.png)
-
-### War Pet Combat Builder & Skill Swap Optimizer
+### War Pet Combat Builder & 135 Official Offline Skill Icons
 Roll-quality evaluation (`S+` to `D`), 8-slot skill simulator (`0★–3★`) with **135 offline official in-game War Pet skill icons** across slots, dropdowns, and combat breakdowns, one-click **Auto-Build Top 8**, live Damage Factor / Healing / Rage modeling, and shareable build strings.
 
 ![War Pet Combat Builder & Optimizer](screenshots/war-pet-builder.png)
 
 ---
 
-## What's New in Drake 6 Gamma (PC & Android)
-- **Multi-Step Research Forecast Engine (`Forecast`):** Automatically pulls your real **Research Speed (%)** from Account Bonuses or your Research Tree, expands whole prerequisite chains (including Scholarship), and uses a **Deadline Beam-Search Optimizer** (`1d / 3d / 7d / 14d / 30d`) to find the highest-gain research sequence inside your time budget — plus a direct Goal progress line on the Command Center Home screen.
-- **Gamma Visual & 75 FPS ReadyToRun Architecture (PC):** Unified 350° Crimson-Iron palette harmonization, GPU-composited **Number Odometer** rolling counters, non-blocking **Text Decode** reveal, packed single-atlas Academy icons, and **ReadyToRun** Windows x64 compilation (~980 ms cold render, 70–78 FPS).
-- **Exact DP Talent Optimizer & Builds for All 73 Heroes (PC & Android):** Curated CoD Wiki / GuildMeta presets with Lv. `2..60` scaling plus Exact DP optimal Role Builds for every hero, 1:1 CoD talent tree validation, and zero-permission Android companion (`5/5` automated JUnit audit suites passing).
-- **Precision 100% Offline OCR (PC & Android):** Heroes Collection (`24/24` exact), Research Academy Tree (`92/102`, `0` mismatches), Buffs (`33/33`), Profile, Units, and KvK Battle Reports — zero internet required.
-- **War Pet Builder Official Skill Icons (PC & Android):** All 135 official in-game War Pet skill icons (`48` shared skills + all signature pet talents) rendered offline across every skill slot, picker dropdown, and combat breakdown row.
-- **Full PC ↔ Android Sync:** Export and import your complete profile, heroes, talents, research, war pets, and battles via a single local JSON backup.
+## What's New in Drake 6.1 Gamma (PC & Android)
+- **T5 Route Planner (`CAV → INF`) on PC & Android:** 8-policy multi-split DAG scheduler covering all 18 CoD Wiki building dependency trees, `Q1 / Q2` dual research queues, speedup pools, material stock/daily income shortfalls, and one-click jump into the live T5 tree.
+- **Live Dual-Queue `Q1 / Q2` Tree, `TreePan`, `BranchView` & Fire Aura:** Smooth click-and-drag panning across the 102-tech tree, instant zero-rebuild Military ↔ Economy switching, glowing `Q1` / `Q2` step strips, animated ember vortices around active heads, and one-click step advancement with prefetched next-step planning.
+- **Crimson Foil HLSL Pixel Shader & Woven Linen Surface (PC):** Hardware-accelerated traveling spectral foil glint (`CrimsonFoil.ps`), procedurally woven seamless crimson linen texture, and continuous cursor-tracked 3D typographic depth parallax.
+- **All 135 Official Offline War Pet Skill Icons (PC & Android):** Complete offline in-game War Pet skill icons (`48` shared skills + all signature pet talents) rendered across every slot, dropdown, and combat breakdown row.
+- **Multi-Step Research Forecast Engine & Exact DP Talent Optimizer (All 73 Heroes):** Deadline Beam-Search (`1d–30d`) Research Forecaster, Exact DP Role Builds for every hero, 100% offline OCR, and zero-permission Android companion (`6/6` automated JUnit audit suites passing).
 
 ---
 
-## Download (Latest Release v6.0 — Drake 6 Gamma)
+## Download (Latest Release v6.1 — Drake 6.1 Gamma)
 
-- **Windows 10/11 (ReadyToRun + Graphical Setup Wizard):** Download **`Drake-6-Gamma-Setup.zip`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click **`Install-Drake.cmd`** (no admin rights or .NET install required; portable `App\Drake.exe` mode also included).
-- **Android 8+ (Mobile Companion v6.0):** Download **`Drake-6-Gamma.apk`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your device (**zero system or network permissions**, clean update over `5.8.x`).
+- **Windows 10/11 (ReadyToRun + Graphical Setup Wizard):** Download **`Drake-6.1-Gamma-Setup.zip`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest), extract it, and double-click **`Install-Drake.cmd`** (no admin rights or .NET install required; portable `App\Drake.exe` mode also included).
+- **Android 8+ (Mobile Companion v6.1):** Download **`Drake-6.1-Gamma.apk`** from [**Releases**](https://github.com/drake-crimson-iron/drake/releases/latest) and install directly on your device (**zero system or network permissions**, clean update over `6.0.x`).
 
 ---
 
@@ -65,5 +69,5 @@ Every release binary is automatically scanned on clean GitHub Actions runners by
 
 | File | Platform | Size | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| `Drake-6-Gamma-Setup.zip` | Windows 10/11 (ReadyToRun + Setup Wizard) | 175.3 MB | `5b4b740e6e8e5ff1fbeba59afd74c731a19c0ace6f7ab5785328b1a6fa7301e0` |
-| `Drake-6-Gamma.apk` | Android 8+ (Full 6 Gamma Parity, 0 permissions) | 73.2 MB | `c3c0b5b98bcf651e52059a7d6d6b2262873f0b118b40f93f27dc0c2d7fa10fed` |
+| `Drake-6.1-Gamma-Setup.zip` | Windows 10/11 (ReadyToRun + Setup Wizard) | 175.5 MB | `5bbb8b3ea574c5a04ed591669c5a047cb7e121d86d83c5f03888b7093dc9b1d8` |
+| `Drake-6.1-Gamma.apk` | Android 8+ (Full 6.1 Gamma Parity, 0 permissions) | 73.3 MB | `adf02a84fa58efc18646397679d24f9a157a5ff3e7b8c66fc40c55dbc11563c6` |
