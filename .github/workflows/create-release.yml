@@ -1,0 +1,36 @@
+name: Publish Release v7.0
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Release v7.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create v7.0 \
+            --repo "${{ github.repository }}" \
+            --title "Drake 7.0 — Battle Intelligence, Digital Twin & Reactive Light (PC & Android)" \
+            --notes "$(cat <<'EOF'
+          ## Drake 7.0 — Battle Intelligence & Crimson Dominion (Windows & Android)
+
+          100% offline Call of Dragons companion with **Battle Intelligence**, **Digital Twin counterfactual simulator**, **T5 Route Planner**, **Research Forecaster**, and **Legion Optimizer** — zero accounts, zero API keys, zero telemetry.
+
+          ### Downloads
+          - **Windows 10/11 (PC ReadyToRun + Graphical Setup Wizard):** Download `Drake-7.0-Setup.zip`, extract it, and double-click `Install-Drake.cmd` (100% English setup wizard, no admin rights or .NET install required; portable `App\Drake.exe` included).
+          - **Android 8+ (Mobile Companion v7.0):** Download `Drake-7.0.apk` and install directly (**zero system/network permissions**, clean direct upgrade over `v6.x`).
+
+          ### What's New in Drake 7.0 (PC & Android)
+          - **Battle Intelligence & Digital Twin (PC & Android):** Scan battle summary videos or screenshots offline (Windows OCR / Android ML Kit) or enter reports manually, track weighted enemy/own Severely Wounded exchange ratios and injury rate differential, and run the **Digital Twin** counterfactual simulator to test every single swap (Role Swap, Hero, Artifact, War Pet) with exact ATK / HP / DEF / MDEF / Survivability / Combat Index deltas.
+          - **Flying Unit, Hero, Artifact & War Pet Rules (PC & Android):** Full catalog and optimizer enforcement of Flying restrictions across single-legion, 5-legion, Research Impact, and Digital Twin simulations.
+          - **Reactive Window Lighting & GPU-Optimized Research Effects (PC):** Window-wide spectral tracer, Crimson Foil shader glint, hover halo dial, click confirmation ripple, rotating research masthead signet with odometer progress, and pre-baked GPU bitmap curl currents for smooth high-FPS motion.
+          - **Full T5 Route Planner, Live Q1/Q2 Tree, 135 Offline Pet Skill Icons & Exact DP Talent Optimizer:** Complete PC & Android feature parity across all 73 heroes, 102 research techs, and 18 CoD buildings.
+          - **Verified Clean:** Every binary is scanned by Microsoft Windows Defender & ClamAV with SHA-256 verification.
+          EOF
+          )"
