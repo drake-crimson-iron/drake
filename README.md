@@ -4,11 +4,20 @@
 
 **100% Offline Call of Dragons Companion, Battle Intelligence & Digital Twin Simulator, T5 Route Planner, Research Forecaster & Legion Optimizer** for **Windows 10/11** and **Android 8+** — full PC & Mobile parity, 6 languages (English default), zero API keys, zero accounts, zero telemetry.
 
-![Drake 7.0 — Command Center](screenshots/home-command-center.png)
+## Official Introduction Video
+
+[![Watch Drake Official Introduction Video (0:52 · 1080p HD)](screenshots/drake-intro-video-poster.png)](https://github.com/drake-crimson-iron/drake/releases/download/v7.0/Drake-Introduction-1080p.mp4)
+
+> **52-second walkthrough (`1080p HD`, English voiceover & captions):** Legion Builder (`98/100` Synergy · `2,856` compared) · `59/59` Talent Studio & Optimizer · War Pet Builder (`S+ 97%` · `Auto-Build Top 8`) · `5/5` Zero-Overlap Formations (`451` score) · Dual-Queue `Q1/Q2` T5 Route (`542` steps) — **[Watch / Download Full 1080p MP4](https://github.com/drake-crimson-iron/drake/releases/download/v7.0/Drake-Introduction-1080p.mp4)**
 
 ---
 
 ## Visual Feature Showcase
+
+### Command Center Overview
+Instant account power & T4/T5 unit snapshot, active legion lineup (`Velyn + Liliya`), and one-click jumps to Heroes, Artifacts, War Pets, Research, Military Analysis, and T5 Route Planner.
+
+![Drake 7.0 — Command Center](screenshots/home-command-center.png)
 
 ### Battle Intelligence & Digital Twin Counterfactual Simulator
 Scan battle report recordings or screenshots **100% offline** (Windows OCR / Android ML Kit) or enter reports manually, track weighted **enemy / own Severely Wounded** exchange ratios and injury rate differential, and run the **Digital Twin** simulator to compare every single upgrade swap (Role Swap, Hero, Artifact, War Pet) against your exact formation, collection, and research.
