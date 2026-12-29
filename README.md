@@ -6,7 +6,7 @@
 
 ## Official Introduction Video
 
-[![Watch Drake Official Introduction Video (0:52 · 1080p HD)](screenshots/drake-intro-video-poster.png)](https://github.com/drake-crimson-iron/drake/releases/download/v7.0/Drake-Introduction-1080p.mp4)
+https://github.com/user-attachments/assets/3e4ab2a1-5147-4a28-b27c-1f7f4fd8a1bb
 
 > **52-second walkthrough (`1080p HD`, English voiceover & captions):** Legion Builder (`98/100` Synergy · `2,856` compared) · `59/59` Talent Studio & Optimizer · War Pet Builder (`S+ 97%` · `Auto-Build Top 8`) · `5/5` Zero-Overlap Formations (`451` score) · Dual-Queue `Q1/Q2` T5 Route (`542` steps) — **[Watch / Download Full 1080p MP4](https://github.com/drake-crimson-iron/drake/releases/download/v7.0/Drake-Introduction-1080p.mp4)**
 
